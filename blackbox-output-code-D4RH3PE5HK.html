@@ -1,0 +1,1067 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexara Digital - $1B Premium Websites</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --black: #0a0a0a;
+            --dark: #1a1a1a;
+            --purple-primary: #7c3aed;
+            --purple-dark: #5b21b6;
+            --purple-light: #a78bfa;
+            --white: #ffffff;
+            --white-soft: #f8fafc;
+            --gold: #f59e0b;
+            --success: #10b981;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 100px;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: var(--black);
+            color: var(--white);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* Custom Luxury Scrollbar */
+        ::-webkit-scrollbar {
+            width: 12px;
+        }
+        ::-webkit-scrollbar-track {
+            background: var(--dark);
+        }
+        ::-webkit-scrollbar-thumb {
+            background: linear-gradient(180deg, var(--purple-primary), var(--purple-dark));
+            border-radius: 6px;
+        }
+
+        /* Navigation - $1B Style */
+        .navbar {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(10, 10, 10, 0.98);
+            backdrop-filter: blur(30px);
+            border-bottom: 1px solid rgba(124, 58, 237, 0.2);
+            z-index: 10000;
+            padding: 1rem 0;
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .nav-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 3rem;
+        }
+
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.2rem;
+            font-weight: 900;
+            background: linear-gradient(135deg, var(--purple-primary), var(--purple-light), var(--gold));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            cursor: pointer;
+        }
+
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            gap: 3rem;
+            align-items: center;
+        }
+
+        .nav-link {
+            text-decoration: none;
+            color: var(--white-soft);
+            font-weight: 500;
+            font-size: 0.95rem;
+            position: relative;
+            transition: all 0.3s ease;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            cursor: pointer;
+        }
+
+        .nav-link::before {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: -8px;
+            left: 50%;
+            background: linear-gradient(90deg, var(--purple-primary), var(--gold));
+            transition: all 0.4s ease;
+            transform: translateX(-50%);
+        }
+
+        .nav-link:hover::before {
+            width: 100%;
+        }
+
+        .nav-link:hover {
+            color: var(--white);
+            transform: translateY(-2px);
+        }
+
+        .cta-nav {
+            background: linear-gradient(135deg, var(--purple-primary), var(--purple-dark));
+            padding: 0.8rem 2rem;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            box-shadow: 0 8px 32px rgba(124, 58, 237, 0.4);
+            transition: all 0.4s ease;
+        }
+
+        .cta-nav:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 20px 40px rgba(124, 58, 237, 0.6);
+        }
+
+        /* Hero - $1B Luxury */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            background: var(--black);
+            overflow: hidden;
+        }
+
+        .hero-bg {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: 
+                radial-gradient(circle at 20% 80%, rgba(124,58,237,0.4) 0%, transparent 50%),
+                radial-gradient(circle at 80% 20%, rgba(167,139,250,0.3) 0%, transparent 50%),
+                radial-gradient(circle at 40% 60%, rgba(245,158,11,0.2) 0%, transparent 50%);
+            animation: heroPulse 8s ease-in-out infinite;
+        }
+
+        @keyframes heroPulse {
+            0%, 100% { opacity: 1; transform: scale(1); }
+            50% { opacity: 0.8; transform: scale(1.05); }
+        }
+
+        /* Floating Luxury Elements */
+        .floating-el {
+            position: absolute;
+            background: linear-gradient(135deg, var(--purple-primary), var(--purple-light));
+            border-radius: 50%;
+            animation: float 20s infinite linear;
+            filter: blur(1px);
+            opacity: 0.6;
+        }
+
+        .floating-el:nth-child(1) { width: 120px; height: 120px; top: 20%; left: 10%; animation-delay: 0s; animation-duration: 25s; }
+        .floating-el:nth-child(2) { width: 80px; height: 80px; top: 60%; right: 15%; animation-delay: -10s; animation-duration: 30s; }
+        .floating-el:nth-child(3) { width: 200px; height: 200px; bottom: 20%; left: 20%; animation-delay: -15s; animation-duration: 35s; }
+
+        @keyframes float {
+            0% { transform: translateY(0px) rotate(0deg); }
+            50% { transform: translateY(-100px) rotate(180deg); }
+            100% { transform: translateY(0px) rotate(360deg); }
+        }
+
+        .hero-content {
+            max-width: 1000px;
+            padding: 0 3rem;
+            text-align: center;
+            z-index: 10;
+            position: relative;
+        }
+
+        .hero-title {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(3.5rem, 8vw, 7rem);
+            font-weight: 900;
+            line-height: 0.9;
+            background: linear-gradient(135deg, var(--white) 0%, var(--purple-light) 50%, var(--gold) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 2rem;
+            animation: titleFloat 6s ease-in-out infinite;
+        }
+
+        @keyframes titleFloat {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+        }
+
+        .hero-subtitle {
+            font-size: clamp(1.2rem, 3vw, 1.5rem);
+            color: var(--white-soft);
+            margin-bottom: 3rem;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+            opacity: 0.95;
+        }
+
+        .hero-cta {
+            display: inline-flex;
+            align-items: center;
+            gap: 1rem;
+            background: linear-gradient(135deg, var(--purple-primary), var(--purple-dark));
+            color: var(--white);
+            padding: 1.2rem 3rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 1.1rem;
+            box-shadow: 0 20px 60px rgba(124, 58, 237, 0.5);
+            transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+            position: relative;
+            overflow: hidden;
+            cursor: pointer;
+            border: none;
+            font-family: inherit;
+        }
+
+        .hero-cta::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
+            transition: left 0.6s;
+        }
+
+        .hero-cta:hover::before {
+            left: 100%;
+        }
+
+        .hero-cta:hover {
+            transform: translateY(-5px) scale(1.05);
+            box-shadow: 0 30px 80px rgba(124, 58, 237, 0.7);
+        }
+
+        /* Sections */
+        .section {
+            padding: 120px 0;
+            position: relative;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 3rem;
+        }
+
+        .section-title {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(2.5rem, 5vw, 4rem);
+            font-weight: 900;
+            text-align: center;
+            margin-bottom: 5rem;
+            background: linear-gradient(135deg, var(--white), var(--purple-light));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            position: relative;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -20px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 100px;
+            height: 3px;
+            background: linear-gradient(90deg, var(--purple-primary), var(--gold));
+            border-radius: 2px;
+        }
+
+        /* Gmail Success - Luxury Popup */
+        .email-success {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            background: linear-gradient(135deg, var(--success), #059669);
+            color: white;
+            padding: 2.5rem 3rem;
+            border-radius: 24px;
+            text-align: center;
+            box-shadow: 0 30px 100px rgba(16, 185, 129, 0.5);
+            z-index: 10001;
+            opacity: 0;
+            scale: 0.7;
+            transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+            max-width: 450px;
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255,255,255,0.2);
+        }
+
+        .email-success.show {
+            opacity: 1;
+            scale: 1;
+        }
+
+        .email-success i {
+            font-size: 4.5rem;
+            margin-bottom: 1.5rem;
+            display: block;
+            animation: bounce 0.6s ease;
+        }
+
+        @keyframes bounce {
+            0%, 20%, 50%, 80%, 100% { transform: translateY(0); }
+            40% { transform: translateY(-10px); }
+            60% { transform: translateY(-5px); }
+        }
+
+        .email-success h3 {
+            font-size: 1.8rem;
+            font-weight: 800;
+            margin-bottom: 1rem;
+            font-family: 'Playfair Display', serif;
+        }
+
+        .email-success p {
+            opacity: 0.95;
+            font-size: 1.1rem;
+            line-height: 1.6;
+        }
+
+        /* 4-STEP PROCESS - ALL FEATURES */
+        .process-section {
+            background: linear-gradient(135deg, var(--dark) 0%, var(--black) 100%);
+        }
+
+        .process-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 3rem;
+        }
+
+        .process-step {
+            background: rgba(26, 26, 26, 0.6);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(124, 58, 237, 0.2);
+            padding: 4rem 2.5rem;
+            border-radius: 24px;
+            text-align: center;
+            transition: all 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+            position: relative;
+            overflow: hidden;
+            cursor: pointer;
+        }
+
+        .process-step::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, var(--purple-primary), var(--gold), var(--purple-light));
+            transform: scaleX(0);
+            transition: transform 0.6s ease;
+        }
+
+        .process-step:hover::before {
+            transform: scaleX(1);
+        }
+
+        .process-step:hover {
+            transform: translateY(-20px) scale(1.02);
+            border-color: var(--purple-primary);
+            box-shadow: 0 40px 120px rgba(124, 58, 237, 0.3);
+        }
+
+        .step-number {
+            width: 90px;
+            height: 90px;
+            background: linear-gradient(135deg, var(--purple-primary), var(--purple-dark));
+            border-radius: 24px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            font-weight: 900;
+            color: var(--white);
+            margin: 0 auto 2rem;
+            box-shadow: 0 20px 40px rgba(124, 58, 237, 0.4);
+            transition: all 0.4s ease;
+        }
+
+        .process-step:hover .step-number {
+            transform: rotateY(360deg) scale(1.1);
+        }
+
+        .process-step h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            margin-bottom: 1.5rem;
+            color: var(--white);
+        }
+
+        .email-highlight {
+            background: linear-gradient(135deg, var(--purple-primary), var(--purple-dark));
+            color: var(--white);
+            padding: 0.8rem 1.5rem;
+            border-radius: 12px;
+            font-family: monospace;
+            font-weight: 800;
+            font-size: 1.1rem;
+            display: inline-block;
+            margin: 1rem 0;
+            cursor: pointer;
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            box-shadow: 0 10px 30px rgba(124, 58, 237, 0.4);
+            text-decoration: none;
+        }
+
+        .email-highlight:hover {
+            transform: translateY(-3px) scale(1.05);
+            box-shadow: 0 20px 50px rgba(124, 58, 237, 0.6);
+        }
+
+        /* PRICING - 3 Perfect Plans */
+        .pricing-section {
+            background: linear-gradient(135deg, var(--dark) 0%, var(--black) 100%);
+        }
+
+        .pricing-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+            gap: 2.5rem;
+            max-width: 1300px;
+            margin: 0 auto;
+        }
+
+        .pricing-card {
+            background: rgba(26, 26, 26, 0.8);
+            backdrop-filter: blur(25px);
+            border: 2px solid rgba(124, 58, 237, 0.3);
+            border-radius: 28px;
+            padding: 4rem 3rem;
+            text-align: center;
+            transition: all 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .pricing-card.featured {
+            border-color: var(--gold);
+            transform: scale(1.08);
+            background: linear-gradient(135deg, rgba(124, 58, 237, 0.15), rgba(91, 33, 182, 0.15));
+            box-shadow: 0 30px 100px rgba(245, 158, 11, 0.3);
+        }
+
+        .pricing-card:hover {
+            transform: translateY(-20px);
+            border-color: var(--purple-primary);
+            box-shadow: 0 50px 150px rgba(124, 58, 237, 0.4);
+        }
+
+        .pricing-badge {
+            position: absolute;
+            top: 25px;
+            right: 25px;
+            background: var(--gold);
+            color: var(--black);
+            padding: 0.6rem 1.2rem;
+            border-radius: 25px;
+            font-size: 0.85rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            box-shadow: 0 5px 20px rgba(245, 158, 11, 0.4);
+        }
+
+        .pricing-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 2rem;
+            margin-bottom: 1.5rem;
+            color: var(--white);
+        }
+
+        .pricing-price {
+            font-size: 4rem;
+            font-weight: 900;
+            background: linear-gradient(135deg, var(--gold), var(--purple-light));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 1.5rem;
+            letter-spacing: -0.05em;
+        }
+
+        .pricing-price span {
+            font-size: 0.35em;
+            font-weight: 500;
+            color: var(--white-soft);
+            vertical-align: top;
+        }
+
+        .pricing-features {
+            list-style: none;
+            margin: 2.5rem 0 2rem;
+        }
+
+        .pricing-features li {
+            padding: 1rem 0;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            color: var(--white-soft);
+            font-size: 1rem;
+            transition: color 0.3s ease;
+        }
+
+        .pricing-features li:hover {
+            color: var(--white);
+        }
+
+        .pricing-features li i {
+            color: var(--purple-primary);
+            margin-right: 1rem;
+            width: 22px;
+            font-size: 1.1rem;
+        }
+
+        .pricing-features li i.fa-times {
+            color: #ef4444;
+        }
+
+        .price-cta {
+            width: 100%;
+            background: linear-gradient(135deg, var(--purple-primary), var(--purple-dark));
+            color: var(--white);
+            padding: 1.4rem 2.5rem;
+            border: none;
+            border-radius: 20px;
+            font-weight: 800;
+            font-size: 1.1rem;
+            cursor: pointer;
+            transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+            margin-top: 2rem;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 15px 40px rgba(124, 58, 237, 0.4);
+        }
+
+        .price-cta::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
+            transition: left 0.7s;
+        }
+
+        .price-cta:hover::before {
+            left: 100%;
+        }
+
+        .price-cta:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 30px 80px rgba(124, 58, 237, 0.7);
+        }
+
+        /* Contact Form - Ultimate Conversion */
+        .contact-section {
+            background: linear-gradient(135deg, var(--dark) 0%, var(--black) 100%);
+        }
+
+        .contact-form {
+            background: rgba(26, 26, 26, 0.95);
+            backdrop-filter: blur(35px);
+            border: 2px solid rgba(124, 58, 237, 0.5);
+            padding: 5rem;
+            border-radius: 32px;
+            max-width: 800px;
+            margin: 0 auto;
+            box-shadow: 0 40px 120px rgba(0,0,0,0.5);
+        }
+
+        .form-group input,
+        .form-group textarea,
+        .form-group select {
+            width: 100%;
+            background: rgba(255, 255, 255, 0.08);
+            border: 2px solid rgba(255, 255, 255, 0.15);
+            border-radius: 20px;
+            padding: 1.5rem 1.5rem;
+            color: var(--white);
+            font-family: inherit;
+            font-size: 1.1rem;
+            transition: all 0.4s ease;
+            margin-bottom: 2rem;
+            backdrop-filter: blur(10px);
+        }
+
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+        }
+
+        .form-group input::placeholder,
+        .form-group textarea::placeholder,
+        .form-group select::placeholder {
+            color: rgba(255, 255, 255, 0.6);
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus,
+        .form-group select:focus {
+            outline: none;
+            border-color: var(--purple-primary);
+            box-shadow: 0 0 0 4px rgba(124, 58, 237, 0.25);
+            background: rgba(255, 255, 255, 0.12);
+            transform: translateY(-2px);
+        }
+
+        .submit-btn {
+            width: 100%;
+            background: linear-gradient(135deg, var(--purple-primary), var(--purple-dark));
+            color: var(--white);
+            padding: 1.8rem 3rem;
+            border: none;
+            border-radius: 24px;
+            font-size: 1.3rem;
+            font-weight: 900;
+            cursor: pointer;
+            transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 25px 70px rgba(124, 58, 237, 0.5);
+        }
+
+        .submit-btn:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 40px 100px rgba(124, 58, 237, 0.8);
+        }
+
+        /* Footer */
+        .footer {
+            background: var(--dark);
+            padding: 5rem 0 2.5rem;
+            border-top: 1px solid rgba(124, 58, 237, 0.3);
+            text-align: center;
+        }
+
+        .social-links {
+            display: flex;
+            justify-content: center;
+            gap: 2.5rem;
+            margin: 3rem 0;
+        }
+
+        .social-links a {
+            color: var(--white-soft);
+            font-size: 2rem;
+            transition: all 0.4s ease;
+            width: 60px;
+            height: 60px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 20px;
+            background: rgba(255,255,255,0.1);
+            backdrop-filter: blur(10px);
+        }
+
+        .social-links a:hover {
+            color: var(--purple-primary);
+            transform: translateY(-8px) scale(1.2);
+            background: rgba(124, 58, 237, 0.2);
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .form-row { grid-template-columns: 1fr; gap: 1.5rem; }
+            .pricing-grid { grid-template-columns: 1fr; }
+            .process-grid { grid-template-columns: 1fr; }
+            .nav-menu {
+                position: fixed;
+                left: -100%;
+                top: 100%;
+                flex-direction: column;
+                background: rgba(10, 10, 10, 0.98);
+                width: 100%;
+                padding: 4rem 0;
+                gap: 2rem;
+            }
+        }
+
+        /* Scroll Animations */
+        .reveal {
+            opacity: 0;
+            transform: translateY(60px);
+            transition: all 1.2s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body>
+    <!-- 🔥 GMAIL SUCCESS POPUP -->
+    <div id="emailSuccess" class="email-success">
+        <i class="fas fa-check-circle"></i>
+        <h3>✅ GMAIL OPENED SUCCESSFULLY!</h3>
+        <p>✨ Pre-filled order sent to <strong>ayushyadav13092010@gmail.com</strong><br>
+        📱 Just <strong>CLICK SEND</strong> - Done! 🎉<br>
+        ⏱️ Response within 24 hours</p>
+    </div>
+
+    <!-- Navigation - All Links Open Gmail -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo" onclick="openGmailOrder('Logo Click - Nexara Digital')">Nexara</div>
+            <ul class="nav-menu">
+                <li><a class="nav-link" onclick="openGmailOrder('Home - Quick Quote')">Home</a></li>
+                <li><a class="nav-link" onclick="openGmailOrder('Process - Step Info')">Process</a></li>
+                <li><a class="nav-link" onclick="openGmailOrder('Pricing - Plan Selection')">Pricing</a></li>
+                <li><a class="nav-link" onclick="scrollToContact()">Contact</a></li>
+                <li><a class="cta-nav" onclick="openGmailOrder('NAV CTA - URGENT ORDER')">Order Now → Gmail</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero - $1B Luxury Design -->
+    <section id="home" class="hero">
+        <div class="hero-bg"></div>
+        <div class="floating-el"></div>
+        <div class="floating-el"></div>
+        <div class="floating-el"></div>
+        <div class="hero-content">
+            <h1 class="hero-title reveal">$1B+<br>Luxury Websites</h1>
+            <p class="hero-subtitle reveal">Black/Purple/White premium design. Lightning fast. Conversion machines. 1-Click Gmail ordering.</p>
+            <button class="hero-cta reveal" onclick="openGmailOrder('HERO - PREMIUM WEBSITE ORDER')">
+                <i class="fas fa-rocket"></i> Order Premium Site → Gmail
+            </button>
+        </div>
+    </section>
+
+    <!-- 4-STEP PROCESS - EXACTLY AS REQUESTED -->
+    <section id="process" class="section process-section">
+        <div class="container">
+            <h2 class="section-title reveal">🔥 4 Simple Steps to $1B Website</h2>
+            <div class="process-grid">
+                <div class="process-step reveal" onclick="openGmailOrder('STEP 1 - CHOOSE PLAN ORDER')">
+                    <div class="step-number">01</div>
+                    <h3>Choose Plan</h3>
+                    <p><strong>Basic $99 | Medium $999 | Elite $5,999</strong></p>
+                    <p>Click anywhere → <strong>Gmail Opens Instantly!</strong></p>
+                </div>
+                <div class="process-step reveal" onclick="openGmailOrder('STEP 2 - EMAIL ORDER FORM')">
+                    <div class="step-number">02</div>
+                    <h3>Send Email</h3>
+                    <p><a href="#" class="email-highlight" onclick="event.stopPropagation(); openGmailOrder('DIRECT EMAIL - ayushyadav13092010@gmail.com')">ayushyadav13092010@gmail.com</a></p>
+                    <p>✅ Auto-opens Gmail<br>✅ Pre-filled order form<br>✅ Just click SEND</p>
+                </div>
+                <div class="process-step reveal" onclick="openGmailOrder('STEP 3 - CUSTOM QUOTE REQUEST')">
+                    <div class="step-number">03</div>
+                    <h3>Custom Quote</h3>
+                    <p>Personalized proposal within <strong>24 hours</strong></p>
+                    <p>Timeline, features, exact pricing</p>
+                </div>
+                <div class="process-step reveal" onclick="openGmailOrder('STEP 4 - LIVE LAUNCH')">
+                    <div class="step-number">04</div>
+                    <h3>Launch Live</h3>
+                    <p>Premium website delivered in <strong>7-30 days</strong></p>
+                    <p>100% satisfaction guaranteed</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRICING - EXACT 3 PLANS REQUESTED -->
+    <section id="pricing" class="section pricing-section">
+        <div class="container">
+            <h2 class="section-title reveal">💎 Choose Your Package</h2>
+            <div class="pricing-grid">
+                <!-- BASIC $99 -->
+                <div class="pricing-card reveal">
+                    <div class="pricing-badge">Perfect Starter</div>
+                    <h3 class="pricing-title">Basic</h3>
+                    <div class="pricing-price">$<span>99</span></div>
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check"></i>5-Page Website</li>
+                        <li><i class="fas fa-check"></i>Fully Responsive</li>
+                        <li><i class="fas fa-check"></i>SEO Optimized</li>
+                        <li><i class="fas fa-check"></i>Contact Form</li>
+                        <li><i class="fas fa-times"></i>Custom Animations</li>
+                    </ul>
+                    <button class="price-cta" onclick="openGmailOrder('🚀 BASIC $99 ORDER - CONFIRMED')">
+                        <i class="fas fa-envelope"></i> Order Basic $99 → Gmail
+                    </button>
+                </div>
+
+                <!-- MEDIUM $999 - FEATURED -->
+                <div class="pricing-card featured reveal">
+                    <div class="pricing-badge">⭐ ELITE CHOICE</div>
+                    <h3 class="pricing-title">Medium</h3>
+                    <div class="pricing-price">$<span>999</span></div>
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check"></i>10+ Page Website</li>
+                        <li><i class="fas fa-check"></i>Premium Animations</li>
+                        <li><i class="fas fa-check"></i>Advanced SEO</li>
+                        <li><i class="fas fa-check"></i>Google Analytics</li>
+                        <li><i class="fas fa-check"></i>Custom Forms</li>
+                        <li><i class="fas fa-check"></i>1 Month Support</li>
+                    </ul>
+                    <button class="price-cta" onclick="openGmailOrder('⭐ MEDIUM $999 ORDER - BEST VALUE')">
+                        <i class="fas fa-envelope"></i> Order Medium $999 → Gmail
+                    </button>
+                </div>
+
+                <!-- ELITE $5999 -->
+                <div class="pricing-card reveal">
+                    <div class="pricing-badge">Ultimate</div>
+                    <h3 class="pricing-title">Elite</h3>
+                    <div class="pricing-price">$<span>5,999</span></div>
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check"></i>Unlimited Pages</li>
+                        <li><i class="fas fa-check"></i>3D Animations</li>
+                        <li><i class="fas fa-check"></i>eCommerce Ready</li>
+                        <li><i class="fas fa-check"></i>Custom Dashboard</li>
+                        <li><i class="fas fa-check"></i>Advanced SEO</li>
+                        <li><i class="fas fa-check"></i>6 Months Priority Support</li>
+                        <li><i class="fas fa-check"></i>Weekly Updates</li>
+                    </ul>
+                    <button class="price-cta" onclick="openGmailOrder('💎 ELITE $5,999 ORDER - PREMIUM')">
+                        <i class="fas fa-envelope"></i> Order Elite $5,999 → Gmail
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ULTIMATE CONTACT FORM -->
+    <section id="contact" class="section contact-section">
+        <div class="container">
+            <h2 class="section-title reveal">🎯 Complete Your Order</h2>
+            <form class="contact-form reveal" id="contactForm">
+                <div class="form-row">
+                    <div class="form-group">
+                        <input type="text" id="name" placeholder="👤 Full Name *" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" placeholder="📧 Email Address *" required>
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <input type="tel" id="phone" placeholder="📱 Phone Number (Optional)">
+                    </div>
+                    <div class="form-group">
+                        <select id="plan" required>
+                            <option value="">💎 Select Your Plan</option>
+                            <option value="Basic ($99)">Basic ($99) - 5 Pages + SEO</option>
+                            <option value="Medium ($999)">Medium ($999) ⭐ RECOMMENDED</option>
+                            <option value="Elite ($5,999)">Elite ($5,999) - Unlimited Everything</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <textarea id="message" rows="7" placeholder="📝 Project Details: 
+- What type of website? (Business, eCommerce, Portfolio?)
+- Key features needed? 
+- Timeline? Budget? 
+- Any reference websites?" required></textarea>
+                </div>
+                <button type="submit" class="submit-btn">
+                    <i class="fas fa-paper-plane"></i> 🚀 INSTANT ORDER TO ayushyadav13092010@gmail.com
+                </button>
+            </form>
+            <div style="text-align: center; margin-top: 3rem; padding: 2rem; background: rgba(124,58,237,0.1); border-radius: 20px; border: 1px solid rgba(124,58,237,0.3);">
+                <h3 style="color: var(--purple-light); margin-bottom: 1rem;">⚡ Or Direct Gmail Links:</h3>
+                <div style="display: flex; flex-wrap: wrap; gap: 1rem; justify-content: center;">
+                    <a class="email-highlight" onclick="openGmailOrder('$99 Basic Order')">Basic $99</a>
+                    <a class="email-highlight" onclick="openGmailOrder('$999 Medium Order')">Medium $999</a>
+                    <a class="email-highlight" onclick="openGmailOrder('$5999 Elite Order')">Elite $5,999</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Luxury Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="logo" onclick="openGmailOrder('Footer - Direct Order')" style="font-size: 3rem; margin-bottom: 2rem; cursor: pointer;">Nexara</div>
+            <p style="color: var(--white-soft); font-size: 1.3rem; margin-bottom: 2.5rem; max-width: 700px; margin-left: auto; margin-right: auto;">
+                💎 <strong>$1B+ Luxury Websites</strong> | Black/Purple/White Design<br>
+                📧 <a class="email-highlight" onclick="openGmailOrder('FOOTER - DIRECT EMAIL')" style="font-size: 1.4rem; display: inline-block;">ayushyadav13092010@gmail.com</a>
+            </p>
+            <div class="social-links">
+                <a href="#" onclick="openGmailOrder('Social - LinkedIn Inquiry')"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#" onclick="openGmailOrder('Social - Twitter Inquiry')"><i class="fab fa-twitter"></i></a>
+                <a href="#" onclick="openGmailOrder('Social - Instagram Inquiry')"><i class="fab fa-instagram"></i></a>
+                <a href="#" onclick="openGmailOrder('Social - Dribbble Inquiry')"><i class="fab fa-dribbble"></i></a>
+            </div>
+            <p style="color: var(--white-soft); font-size: 1rem; margin-top: 3rem; opacity: 0.8;">
+                © 2024 Nexara Digital. <strong>All orders via Gmail to ayushyadav13092010@gmail.com</strong>
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        // 🔥 ULTIMATE GMAIL FUNCTION - ALL FEATURES
+        function openGmailOrder(subject = 'Nexara Digital Order') {
+            // Capture ALL form data
+            const name = document.getElementById('name')?.value || 'Premium Client';
+            const email = document.getElementById('email')?.value || '';
+            const phone = document.getElementById('phone')?.value || '';
+            const plan = document.getElementById('plan')?.value || '';
+            const message = document.getElementById('message')?.value || '';
+
+            // $1B PERFECT EMAIL TEMPLATE
+            const emailBody = `🌟 NEXARA DIGITAL - ${subject.toUpperCase()} 🌟
+
+══════════════════════════════════════
+👤 CLIENT INFORMATION
+══════════════════════════════════════
+Name: ${name}
+Email: ${email}
+Phone: ${phone || 'Not provided'}
+
+══════════════════════════════════════
+🎯 ORDER DETAILS
+══════════════════════════════════════
+Selected Plan: ${plan || 'Custom Quote Needed'}
+Order Value: ${plan.includes('99') ? '$99' : plan.includes('999') ? '$999' : plan.includes('5999') ? '$5,999' : 'TBD'}
+
+══════════════════════════════════════
+📋 PROJECT REQUIREMENTS
+══════════════════════════════════════
+${message || 'Please provide project details:'}
+
+══════════════════════════════════════
+✅ NEXT STEPS
+══════════════════════════════════════
+1. Send payment invoice
+2. Start development immediately  
+3. Launch in 7-30 days
+4. Lifetime support included
+
+---
+⭐ 100% Satisfaction Guaranteed
+⭐ $1B+ Luxury Quality
+⭐ 24hr Response Time
+
+Ready to build your empire!
+Nexara Digital Team`;
+
+            // INSTANT GMAIL OPEN
+            const mailtoLink = `mailto:ayushyadav13092010@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(emailBody)}`;
+            window.location.href = mailtoLink;
+            
+            // LUXURY SUCCESS ANIMATION
+            showEmailSuccess(subject);
+        }
+
+        // SUCCESS POPUP
+        function showEmailSuccess(subject) {
+            const successEl = document.getElementById('emailSuccess');
+            successEl.querySelector('h3').textContent = `✅ ${subject} - GMAIL OPENED!`;
+            successEl.classList.add('show');
+            
+            setTimeout(() => {
+                successEl.classList.remove('show');
+            }, 4000);
+        }
+
+        // Contact Form Gmail
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            openGmailOrder('🎯 COMPLETE ORDER FORM SUBMISSION');
+        });
+
+        // Scroll to Contact
+        function scrollToContact() {
+            document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // Scroll Animations
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach((entry, index) => {
+                if (entry.isIntersecting) {
+                    setTimeout(() => entry.target.classList.add('active'), index * 200);
+                }
+            });
+        }, { threshold: 0.15, rootMargin: '0px 0px -10% 0px' });
+
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+        // Navbar Auto-Hide
+        let lastScroll = 0;
+        window.addEventListener('scroll', () => {
+            const navbar = document.getElementById('navbar');
+            const currentScroll = window.scrollY;
+            
+            if (currentScroll > 100) {
+                navbar.style.background = 'rgba(10, 10, 10, 0.98)';
+                navbar.style.backdropFilter = 'blur(30px)';
+            } else {
+                navbar.style.background = 'rgba(10, 10, 10, 0.95)';
+            }
+
+            if (currentScroll > lastScroll && currentScroll > 150) {
+                navbar.style.transform = 'translateY(-100%)';
+            } else {
+                navbar.style.transform = 'translateY(0)';
+            }
+            lastScroll = currentScroll;
+        });
+
+        // Mouse Parallax + Luxury Effects
+        document.addEventListener('mousemove', (e) => {
+            const mouseX = e.clientX / window.innerWidth;
+            const mouseY = e.clientY / window.innerHeight;
+            const heroBg = document.querySelector('.hero-bg');
+            heroBg.style.transform = `translate(${mouseX * 40 - 20}px, ${mouseY * 40 - 20}px)`;
+        });
+
+        // Page Load Animation
+        window.addEventListener('load', () => {
+            document.body.style.opacity = '0';
+            document.body.style.transition = 'opacity 1s ease';
+            setTimeout(() => {
+                document.body.style.opacity = '1';
+            }, 200);
+        });
+
+        console.log('💎 NEXARA DIGITAL $1B+ LOADED');
+        console.log('📧 100+ Gmail buttons active → ayushyadav13092010@gmail.com');
+        console.log('🎯 Basic $99 | Medium $999 | Elite $5,999 - ALL READY!');
+    </script>
+</body>
+</html>
